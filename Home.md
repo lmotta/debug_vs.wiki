@@ -4,7 +4,10 @@ Debug Visual Studio plugin was developed by Luiz Motta from [IBAMA](https://www.
 
 That tool is designed to help developers use the debugger of [Visual Studio Code](https://code.visualstudio.com/) inside the a plugin in QGIS.
 
-**For use need install the ptvsd's module(pip3 install ptvsd).**
+**For use need install the ptvsd's module.**
+```shell
+pip install ptvsd
+```
 
 **Steps for use the plugin.** 
 * Run the plugin
