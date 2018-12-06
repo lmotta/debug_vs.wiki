@@ -15,18 +15,18 @@ pip install ptvsd
 
 
 
-![mask overview](https://drive.google.com/uc?id=1OIQfxnbP4zQYMqV_1ttnkuVs0FApVLVo)
+![run plugin](https://drive.google.com/uc?id=1OIQfxnbP4zQYMqV_1ttnkuVs0FApVLVo)
 
-![mask overview](https://drive.google.com/uc?id=1wmOkV7fS5aYNlbQUoaaB5IlGAeofTvme)
+![message plugin](https://drive.google.com/uc?id=1wmOkV7fS5aYNlbQUoaaB5IlGAeofTvme)
 
 * In VS Code start debugging with Python:Attach
 
 
 
-![mask overview](https://drive.google.com/uc?id=1VMvsUFDq0xTEY-kNUkSunPjuRtjKgqTf)
+![vs code run](https://drive.google.com/uc?id=1VMvsUFDq0xTEY-kNUkSunPjuRtjKgqTf)
 
 * Add the point for debugging and run your plugin for debug.
 
 
 
-![mask overview](https://drive.google.com/uc?id=1fXeia5DmDptkY_euTZPS4zJsjkdps-xI)
+![mark debuger](https://drive.google.com/uc?id=1fXeia5DmDptkY_euTZPS4zJsjkdps-xI)
