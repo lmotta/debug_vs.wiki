@@ -6,7 +6,7 @@ That tool is designed to help developers use the debugger of [Visual Studio Code
 
 **For use need install the ptvsd's module.**
 ```shell
-pip install ptvsd
+pip3 install ptvsd
 ```
 
 **Steps for use the plugin.** 
