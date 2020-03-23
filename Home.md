@@ -22,7 +22,7 @@ pip3 install ptvsd
 
 ![alt-text-1](https://github.com/lmotta/debug_vs_plugin/blob/master/doc/vscode_02_node_lauch-json.png)
 
-* Edit launch.json file
+* Edit launch.json file - Use same Port and Host in plugin's message (localhost and **5678**)
 
 ![alt-text-1](https://github.com/lmotta/debug_vs_plugin/blob/master/doc/vscode_03_qgis_lauch-json.png)
 
